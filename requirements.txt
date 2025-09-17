@@ -6,7 +6,3 @@ plotly
 networkx
 scipy
 gunicorn
-openpyxl
-warnings
-io
-base64
