@@ -6,3 +6,6 @@ plotly
 networkx
 scipy
 gunicorn
+warnings
+io
+base64
